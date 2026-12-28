@@ -85,3 +85,10 @@ Fråga efter både start- och slutdatum när du behöver veta vilken period någ
 > Se stilen GOV.UK för att skriva [datum och datumintervall](https://design-system.service.gov.uk/patterns/dates/).
 
 Om du anger ett exempeldatum, använd 13 eller mer för dagen och 9 eller mindre för månaden - till exempel '27 3 2007'. Detta hjälper användare att ange datumet i rätt ordning och visar dem att de inte behöver inkludera inledande nollor.
+
+## Exempel från myndigheter
+
+### eferensimplementation från Försäkringskassan
+
+Försäkringskassans datumväljare visar ett exempel på hur användaren kan välja datum i en kalender. Dokumentationen beskriver bland annat när kalendern är användbar och hur den fungerar på olika skärmstorlekar.
+[Läs om Försäkringskassans datumväljare](https://forsakringskassan.github.io/designsystem/latest/components/input/fdatepickerfield.html)
